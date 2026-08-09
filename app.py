@@ -162,3 +162,4 @@ if __name__ == '__main__':
     debug = os.environ.get('DEBUG', 'True').lower() in ('1', 'true', 'yes')
     print(f"Starting app on {host}:{port}, debug={debug}")
     app.run(host=host, port=port, debug=debug)
+# it is automated resume scReen using DL,NLP
